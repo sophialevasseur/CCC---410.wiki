@@ -1,3 +1,6 @@
 ## [Back](https://github.com/sophialevasseur/CCC---410/wiki/Weekly-Progress)
 
-# Developing Project Ideas
+# Weekly Goals: 
+### Developing Project Ideas
+
+***
