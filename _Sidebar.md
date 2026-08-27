@@ -2,6 +2,6 @@
 
 ## [📆Weekly Progress📆](https://github.com/sophialevasseur/CCC---410/wiki/Weekly-Progress)
 
-## [🧠Brainstorming🧠](url)
+## [🧠Brainstorming🧠](https://github.com/sophialevasseur/CCC---410/wiki/Brainstorming)
 
-## [📜References📜](url)
+## [📜References📜](https://github.com/sophialevasseur/CCC---410/wiki/References)
