@@ -3,7 +3,7 @@
 # Fall Semester Content by Week
 | Week | Content | Link
 | - | - | - |
-| 0️⃣1️⃣ | • Introduction and Team Creation (all ITS majors)  | [Week 1](url)
+| 0️⃣1️⃣ | • Introduction and Team Creation (all ITS majors)  | [Week 1](https://github.com/sophialevasseur/CCC---410/wiki/Week-1)
 | 0️⃣2️⃣ | • Developing Project Ideas | [Week 2](url) |
 | 0️⃣3️⃣ | • Develop Problem & Purpose statements/Drafting Chapter 1 • Team Meetings Blog Post #1  | [Week 3](url) |
 | 0️⃣4️⃣ | • Workshop #1: Library Instruction (Monday) • Research, Team Meetings • Chapter 1 Draft • Workshop #2: Resume Refresh (Thursday) | [Week 4](url) |
