@@ -1,6 +1,9 @@
 ## [Back](https://github.com/sophialevasseur/CCC---410/wiki/Weekly-Progress)
 
-# Introduction and Team Creation 
+# Weekly Goals: 
+### Introduction and Team Creation 
+
+***
 
 * **Group Members**: 
   * Sophia Levasseur
