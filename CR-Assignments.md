@@ -1,6 +1,6 @@
 | Due Date | Assignment | Tasks | Completed? | Link | 
 | - | - | - | - | - |
-| - | CR1 | - | ❌  | [CR1](url) |
+| September 6 | CR1 | - | ❌  | [CR1](url) |
 | September 20 | CR2 | - | ❌ | [CR2](url) |
 | October 4 | CR3 | - | ❌ | [CR3](url) |
 | October 18 | CR4 | - | ❌ | [CR4](url) |
