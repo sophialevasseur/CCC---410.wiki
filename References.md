@@ -7,3 +7,6 @@
 Networking Contacts:
 * Caitlin Allen
    * Worked for Stripe
+
+Library Resource Session: 
+* LibKey Nomad
