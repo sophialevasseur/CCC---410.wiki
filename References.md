@@ -22,6 +22,6 @@
 * [Hardening Network Servers](https://faulkner.com/faits/hardening-network-servers/)
 
 ## Web Development Resources: 
-* [text](url)
-* [text](url)
-* [text](url)
+* [Web Developer](https://research-ebsco-com.cobalt.champlain.edu/c/uomcmi/search/details/qvo2q5g4hz?q=web+development)
+* [Node web development : a practical introduction to Node.js, an exciting server-side JavaScript web development stack / David Herron.](https://research-ebsco-com.cobalt.champlain.edu/c/uomcmi/search/details/inuh5x5n5z?limiters=None&q=javascript%20web%20development&searchMode=all)
+* [Algorithms for Securing Medical Web Pages and Files](https://research-ebsco-com.cobalt.champlain.edu/c/uomcmi/search/details/fptkouoonb?q=securing%20a%20website%20database)
