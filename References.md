@@ -20,3 +20,8 @@
 * [Web Browser Security and Privacy](https://faulkner.com/securitymgmt/web-browser-security-and-privacy/)
 * [Penetration Testing and Ethical Hacking](https://faulkner.com/faits/penetration-testing-and-ethical-hacking-2/)
 * [Hardening Network Servers](https://faulkner.com/faits/hardening-network-servers/)
+
+## Web Development Resources: 
+* [text](url)
+* [text](url)
+* [text](url)
