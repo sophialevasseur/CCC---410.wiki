@@ -3,4 +3,4 @@
 
 
 
-[Mariam's Group Assignments](url)
+[Mariam's Group Assignments](https://github.com/sophialevasseur/CCC---410/wiki/CR-Assignments)
