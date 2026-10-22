@@ -6,3 +6,6 @@
 ### Blog Post #3
 
 ***
+
+## Team Assignments: 
+
