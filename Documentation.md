@@ -11,7 +11,7 @@
 * [ER Diagram](https://github.com/sophialevasseur/CCC---410/wiki/Entity%E2%80%90Relationship-Diagram-(ER))
 
 ## 4: Purchases and Budget:
-* [Domain Purchase](url)
+* [Domain Purchase](https://github.com/sophialevasseur/CCC---410/wiki/Domain-Purchase)
 
 
 ### Resources: 
