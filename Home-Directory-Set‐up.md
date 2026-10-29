@@ -1,3 +1,5 @@
+## [Documentation](https://github.com/sophialevasseur/CCC---410/wiki/Documentation)
+
 # Setting up a home directory website page:
 
 1. First we are going to create a directory on the server to be our home directory:
