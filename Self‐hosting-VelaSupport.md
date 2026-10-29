@@ -56,18 +56,61 @@ sudo apt update
 sudo apt install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin
 ```
 
-3. 
+   * After installation, verify that Docker is running:
+```
+ sudo systemctl status docker
+```
+
+   * If Docker is not running, start it manually:
+```
+ sudo systemctl start docker
+```
+
+3. Verify that the installation is successful by running the `hello-world` image:
+```
+ sudo docker run hello-world
+```
+
 
 ## Install from a package: 
 
-## Install using the convenience script:
+1. Go to https://download.docker.com/linux/ubuntu/dists/.
 
+2. Select your Ubuntu version in the list.
 
+3. Go to `pool/stable/` and select the applicable architecture (`amd64`, `armhf`, `arm64`, or `s390x`).
 
+4. Download the following `deb` files for the Docker Engine, CLI, containerd, and Docker Compose packages:
 
+   * `containerd.io_<version>_<arch>.deb`
+   * `docker-ce_<version>_<arch>.deb`
+   * `docker-ce-cli_<version>_<arch>.deb`
+   * `docker-buildx-plugin_<version>_<arch>.deb`
+   * `docker-compose-plugin_<version>_<arch>.deb`
 
+5. Install the `.deb` packages. Update the paths in the following example to where you downloaded the Docker packages.
+```
+ sudo dpkg -i ./containerd.io_<version>_<arch>.deb \
+  ./docker-ce_<version>_<arch>.deb \
+  ./docker-ce-cli_<version>_<arch>.deb \
+  ./docker-buildx-plugin_<version>_<arch>.deb \
+  ./docker-compose-plugin_<version>_<arch>.deb
+```
 
+   * After installation, verify that Docker is running:
+```
+ sudo systemctl status docker
+```
 
+   * If Docker is not running, start it manually:
+```
+ sudo systemctl start docker
+```
+
+6. Verify that the installation is successful by running the hello-world image:
+```
+ sudo docker run hello-world
+```
 
 
 # Resources: 
