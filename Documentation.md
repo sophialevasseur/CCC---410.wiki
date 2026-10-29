@@ -10,6 +10,10 @@
 ## 3: Database Catalogue
 * [ER Diagram](https://github.com/sophialevasseur/CCC---410/wiki/Entity%E2%80%90Relationship-Diagram-(ER))
 
+## 4: Purchases and Budget:
+* [Domain Purchase](url)
+
+
 ### Resources: 
 * [Building a Simple Web Server with Docker: A Step-by-Step Guide](https://medium.com/@foluwadaniel_8570/building-a-simple-web-server-with-docker-a-step-by-step-guide-a829d79e9a6c)
 * [Host Apps for Free? Here's How with Docker Compose | Self-Hosting Beginner's Guide (2026)](https://www.youtube.com/watch?v=0-R9eyEbfmw&t=19s)
