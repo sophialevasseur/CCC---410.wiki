@@ -14,7 +14,7 @@
 * [Domain Purchase](https://github.com/sophialevasseur/CCC---410/wiki/Domain-Purchase)
 
 ## 5: Scope: 
-* [Scope](url)
+* [Scope](https://github.com/sophialevasseur/CCC---410/wiki/VelaSupports-Scope)
 
 
 ### Resources: 
