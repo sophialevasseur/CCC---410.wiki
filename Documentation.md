@@ -13,6 +13,9 @@
 ## 4: Purchases and Budget:
 * [Domain Purchase](https://github.com/sophialevasseur/CCC---410/wiki/Domain-Purchase)
 
+## 5: Scope: 
+* [Scope](url)
+
 
 ### Resources: 
 * [Building a Simple Web Server with Docker: A Step-by-Step Guide](https://medium.com/@foluwadaniel_8570/building-a-simple-web-server-with-docker-a-step-by-step-guide-a829d79e9a6c)
