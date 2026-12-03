@@ -20,12 +20,3 @@
 | 1️⃣4️⃣ | • Thanksgiving Break | [Week 14](https://github.com/sophialevasseur/CCC---410/wiki/Week-14) |
 | 1️⃣5️⃣ | • Team Meetings • Submit Final Draft Document • Continue Building Prototype • Prepare Final Presentation • Blog Post #5 | [Week 15](https://github.com/sophialevasseur/CCC---410/wiki/Week-15) |
 | 1️⃣6️⃣ | • Final Presentations and Prototype Demos | [Week 16](https://github.com/sophialevasseur/CCC---410/wiki/Week-16) |
-
-
-
-
-
-
-***
-
-[Mariam's Group Assignments](https://github.com/sophialevasseur/CCC---410/wiki/CR-Assignments)
